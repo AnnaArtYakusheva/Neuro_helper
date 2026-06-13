@@ -2,7 +2,17 @@
 
 Простое веб-приложение для генерации планов, чек-листов, идей и объяснений с помощью AI.
 
-## Что умеет
+## Архитектура
+
+Frontend (React + Vite)
+        ↓
+Backend (FastAPI)
+        ↓
+OpenRouter
+        ↓
+Gemini 2.5 Flash Lite
+
+## Возможности
 
 - принимает запрос пользователя;
 - поддерживает 4 режима: план, чек-лист, идеи, объяснение;
@@ -95,3 +105,6 @@ npm run build
 Проверенная модель на момент разработки:
 
 google/gemini-2.5-flash-lite
+
+<img width="903" height="843" alt="image" src="https://github.com/user-attachments/assets/c050ef2c-80db-48d6-9983-5b7f3de008b6" />
+
